@@ -1,6 +1,6 @@
 # Console Commands
 
-All KleinWorks Machinima specific console commands start with `KW_`, so you can see all of them by typing KW_ into the console.
+All KleinWorks Machinima specific console commands start with `kw_`, so you can see all of them by typing kw_ into the console.
 
 #### `kw_entrec_record`
 	Start/stops an EntRec recording, can be set to either 1 or 0. 1 starts a recording, 0 ends a recording.
