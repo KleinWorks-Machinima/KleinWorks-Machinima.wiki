@@ -1,5 +1,3 @@
-# Hammer Entities
-
 All of the Hammer Entities unique to KleinWorks Machinima. To use these entities in Hammer you have to add the `kleinworks.fgd` file to Hammer's 'Game Data Files' list, found in Tools->Options in Hammer.
 
 
