@@ -9,6 +9,7 @@ A point entity that acts as a way to control EntRec using Hammer's I/O system.
 
 ##### `AddEntToRecording`
 Takes an entity's name or a [targetname](https://developer.valvesoftware.com/wiki/Targetname) as a parameter, adding the entity specified to EntRec selection.
+
 Example: To make an entity add itself to EntRec selection, give that entity an output that fires AddEntToRecording with '!caller' as the parameter.
 
 ##### `StartRecording`
