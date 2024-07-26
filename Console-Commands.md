@@ -25,7 +25,7 @@ All KleinWorks Machinima specific console commands start with `kw_`, so you can 
 	If passed no arguments, will try to deselect any entity under the Player's crosshair for recording. 
 	If passed a name as an argument, will try to deselect any entity matching that name in the list of currently selected entities. Does not work with targetnames, unlike 'kw_entrec_select'.
 	
-	Can also deselect entities by the entity's index (or position) if passed a number as an argument, for example: 
+	Can also deselect entities by the entity's index (or position) in the selected entities list if passed a number as an argument, for example: 
 	If there are 3 entities selected for recording, using 'kw_entrec_deselect 0' will deselect the first entity in the list of selected entities.
 	
 	The names and the indexes of entities selected for recording can be displayed using the 'kw_entrec_print' command.
@@ -43,13 +43,12 @@ All KleinWorks Machinima specific console commands start with `kw_`, so you can 
 	Disabled if set to -1, and is set to -1 by default.
 
 ### `kw_entrec_reset_sockets`
-	Resets EntRec's messaging system entirely, forcibly stopping any ongoing recording.
-	Useful for fixing EntRec if it starts bugging out or refuses to start or stop a recording instead of restarting the game entirely.
+	Resets EntRec's messaging system entirely, forcibly stopping any ongoing recordings.
 
 	Use this if EntRec starts bugging out, it will usually fix the issue.
 
 ### `entrec_debug_controlpanel`
-	Currently unimplemented, shows the 'entrec control panel'. Currently unused and not very useful, will probably be worked on eventually.
+	Currently unimplemented, would show the 'entrec control panel'.
 
 ### `entrec_showcontrolpanel`
-	Currently unimplemented, toggles the 'entrec control panel'. Currently unused and not very useful, will probably be worked on eventually.
+	Currently unimplemented, would toggle the 'entrec control panel'.
