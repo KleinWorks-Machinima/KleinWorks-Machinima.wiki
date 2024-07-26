@@ -2,14 +2,14 @@ All KleinWorks Machinima specific console commands start with `kw_`, so you can 
 
 
 
-#### `kw_entrec_record`
+### `kw_entrec_record`
 	Start/stops an EntRec recording, can be set to either 1 or 0. 1 starts a recording, 0 ends a recording.
 	
 	If supplied no arguments, will act like a toggle (if set to 0, sets itself to 1, and vice versa).
 
 ### `kw_entrec_record_until`
 	Allows you to set how long an EntRec recording can last before automatically stopping. Value is in ticks, I.E if set to 30 then all EntRec recordings will automatically stop after recording 30 ticks.
-	Disabled if set to a value below 1, and is set to 0 be default.
+	Disabled if set to a value below 1, and is set to 0 by default.
 
 ### `kw_entrec_select`
 	For selecting entities to record in-game.
