@@ -47,6 +47,11 @@ All KleinWorks Machinima specific console commands start with `kw_`, so you can 
 
 	Use this if EntRec starts bugging out, it will usually fix the issue.
 
+### `kw_entrec_record_sounds`
+	An option to enable/disable the recording of sound entities by EntRec.
+
+	Disabled if set to 0, and is set to 0 by default.
+
 ### `entrec_debug_controlpanel`
 	Currently unimplemented, would show the 'entrec control panel'.
 
